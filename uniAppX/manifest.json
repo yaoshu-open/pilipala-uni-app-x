@@ -12,5 +12,10 @@
 	"vueVersion": "3",
 	"web": {
 		"router": { "base": "/", "mode": "" }
+	},
+	"mp-weixin": {
+		"appid": "touristappid",
+		"setting": { "urlCheck": false, "es6": true, "minified": true },
+		"usingComponents": true
 	}
 }
