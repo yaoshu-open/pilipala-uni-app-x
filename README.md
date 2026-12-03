@@ -6,6 +6,8 @@
 
 把一款成熟的 Flutter 客户端（piliPala，近 7 万行 Dart 代码）整体翻译成 uni-app x 工程：一套代码，多端运行。
 
+**[官网与文档 · docs.yaoshu.cc](https://docs.yaoshu.cc/)**
+
 ![brand](https://img.shields.io/badge/%E7%88%BB%E6%9E%A2%20code-pilipala%20uni--app%20x-0ea5e9)
 ![stack](https://img.shields.io/badge/stack-uni--app%20x%20%2B%20%E7%88%BB%E6%9E%A2%E8%87%AA%E7%A0%94%E7%BB%84%E4%BB%B6%E4%BD%93%E7%B3%BB-42b883)
 ![license](https://img.shields.io/badge/license-GPL--3.0-green)
@@ -72,6 +74,14 @@ pilipala-uni-app-x/
 ├── android/ ios/ macos/ windows/ linux/ web/   # 原 Flutter 各端壳
 └── LICENSE          # GPL-3.0
 ```
+
+## 关于爻枢 code
+
+爻枢 code 把已经跑通的存量应用整体翻译到 uni-app x：一套代码覆盖 App（Android / iOS / 鸿蒙）、小程序与 Web，原有功能、交互与接口语义逐条对齐。
+
+本仓库是一场完整公开的演示——原 piliPala 留在 `lib/` 作事实源，翻译产物在 `uniAppX/` 直接可运行、可对照。
+
+官网与文档：<https://docs.yaoshu.cc/>
 
 ## 致谢与原项目
 
